@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vue & Nuxt Lernpfad für React/Next-Devs</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🟢</text></svg>" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('vue-nuxt-lernpfad.v1') || '{}');
+        var t = s.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Navigation öffnen">☰</button>
+    <a href="#/" class="brand"><span class="logo-v">V</span><span class="logo-n">N</span> Vue &amp; Nuxt Lernpfad</a>
+    <div class="top-progress" title="Gesamtfortschritt">
+      <div class="bar"><div class="fill" id="topFill"></div></div>
+      <span id="topLabel">0 %</span>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="Farbschema wechseln" title="Hell/Dunkel">🌓</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <input type="search" id="search" class="search" placeholder="Sessions durchsuchen… (z. B. useEffect)" />
+      <nav id="nav"></nav>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+  <script src="content-vue.js"></script>
+  <script src="content-nuxt.js"></script>
+  <script src="content-extra.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
